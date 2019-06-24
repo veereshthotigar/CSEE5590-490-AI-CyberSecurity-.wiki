@@ -18,7 +18,9 @@
 
 ### **Professor**: Dr. Yug Yung Lee
 
-### **Course**: CSEE5590/CS490 Applied Programming Learning 
+### **Course**: CSEE5590/CS490 AI CyberSecurity Programming
+
+## Objective
 
 
 ## Code snippet and output
