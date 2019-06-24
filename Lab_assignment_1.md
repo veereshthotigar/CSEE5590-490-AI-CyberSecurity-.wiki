@@ -14,8 +14,6 @@
 
 ![1](https://github.com/veereshthotigar/CSEE5590-490-AI-CyberSecurity-/blob/master/Lab1/screenshots/8.png)
 
-![1](https://github.com/veereshthotigar/CSEE5590-490-AI-CyberSecurity-/blob/master/Lab1/screenshots/9.1.png)
-
 ![1](https://github.com/veereshthotigar/CSEE5590-490-AI-CyberSecurity-/blob/master/Lab1/screenshots/9.2.png)
 
 ![1](https://github.com/veereshthotigar/CSEE5590-490-AI-CyberSecurity-/blob/master/Lab1/screenshots/9.3.png)
